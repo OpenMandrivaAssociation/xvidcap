@@ -37,6 +37,11 @@ Patch6:		xvidcap-1.1.7-glib.patch
 Patch7:		xvidcap-1.1.7-add-ru-localization.patch
 Patch8:		xvidcap-1.1.7-automake-1.13.patch
 
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	docbook-utils
 BuildRequires:	intltool
 BuildRequires:	scrollkeeper
