@@ -21,7 +21,7 @@
 Name:		xvidcap
 Summary:	Screen capture video recorder
 Version:	1.1.7
-Release:	6%{?extrarelsuffix}
+Release:	7%{?extrarelsuffix}
 License:	GPLv2+
 Group:		Video
 URL:		https://xvidcap.sourceforge.net/
