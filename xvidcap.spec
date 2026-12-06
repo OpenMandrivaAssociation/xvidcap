@@ -82,15 +82,15 @@ This package is in Restricted reporitory as it is linked with patented codecs.
 %prep
 %setup -q
 cp -p %{SOURCE1} po/ru.po
-%patch0 -p0 -b .docbook
-%patch1 -p1
-%patch2 -p0 -b .fixawk
-%patch3 -p1
-%patch4 -p1
-%patch5 -p0
-%patch6 -p1
-%patch7 -p1 -b .ru_po
-%patch8 -p0
+%patch 0 -p0 -b .docbook
+%patch 1 -p1
+%patch 2 -p0 -b .fixawk
+%patch 3 -p1
+%patch 4 -p1
+%patch 5 -p0
+%patch 6 -p1
+%patch 7 -p1 -b .ru_po
+%patch 8 -p0
 
 aclocal
 autoheader
